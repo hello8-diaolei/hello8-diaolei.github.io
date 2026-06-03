@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Lei Diao - Personal Homepage</title>
+<style>
+body {
+    font-family: Georgia, serif;
+    background-color: #eee8f3;
+    margin: 0;
+    padding: 0;
+    color: #000;
+}
+
+.container {
+    max-width: 960px;
+    margin: 30px auto;
+    padding: 20px 50px;
+    background-color: #fff;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.hero img {
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 4px 4px 12px #888888;
+}
+
+.hero-info h1 {
+    color: #6b4f8a;
+    margin: 0;
+}
+
+.hero-info p {
+    margin: 5px 0;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #6b4f8a;
+    border-bottom: 1px solid #aaaaaa;
+    padding-bottom: 5px;
+}
+
+.education, .experience {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.experience td, .education td {
+    vertical-align: top;
+    padding: 10px 0;
+}
+
+.logo-box {
+    width: 160px;
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 4px 4px 12px #888888;
+}
+
+.logo-box img {
+    max-width: 120px;
+    max-height: 120px;
+}
+
+.projects {
+    padding: 10px;
+    background: #f8f4fc;
+    border-radius: 5px;
+}
+
+a {
+    text-decoration: none;
+    color: #6b4f8a;
+}
+a:hover {
+    text-decoration: underline;
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <img src="me.png" alt="Lei Diao">
+        <div class="hero-info">
+            <h1>Lei Diao</h1>
+            <p>4th-year B.S. Student in Software Engineering, Hunan Normal University</p>
+            <p>Email: hello8.diaolei [at] gmail.com</p>
+            <p>Wechat: saymoring2hello8</p>
+            <p>
+                <a href="https://github.com/hello8-diaolei"><img src="https://cdn.simpleicons.org/github/6b4f8a" height="30px" style="vertical-align: middle;"></a>
+            </p>
+        </div>
+    </div>
+
+    <!-- About Me -->
+    <section>
+        <h2>About Me</h2>
+        <p>
+            Hello! I am a 4th-year undergraduate student majoring in Software Engineering at Hunan Normal University.
+            I am passionate about Backend Development and AI Engineering, and I am continuously learning new technologies
+            to build production-grade software systems.
+        </p>
+    </section>
+
+    <!-- Education -->
+    <section>
+        <h2>Education</h2>
+        <table class="education">
+            <tr>
+                <td width="180">
+                    <div class="logo-box">
+                        <img src="HUNNU.png" alt="Hunan Normal University">
+                    </div>
+                </td>
+                <td>
+                    <p><b>Hunan Normal University, China</b></p>
+                    <p>B.S. Candidate in Software Engineering (Expected 2026)</p>
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Industrial Experience -->
+    <section>
+        <h2>Industrial Experience</h2>
+        <table class="experience">
+            <tr>
+                <td width="180">
+                    <div class="logo-box">
+                        <img src="SHEIN.png" alt="SHEIN">
+                    </div>
+                </td>
+                <td>
+                    <p><b>SHEIN</b></p>
+                    <p>Python Developer</p>
+                    <p>Jan 2024 – Apr 2024</p>
+                </td>
+            </tr>
+            <tr>
+                <td width="180">
+                    <div class="logo-box">
+                        <img src="Tencent.png" alt="Tencent">
+                    </div>
+                </td>
+                <td>
+                    <p><b>Tencent WXG (WeRead)</b></p>
+                    <p>Backend Intern</p>
+                    <p>Mar 2025 – Jun 2025</p>
+                </td>
+            </tr>
+            <tr>
+                <td width="180">
+                    <div class="logo-box">
+                        <img src="meituan.png" alt="Meituan Daojia">
+                    </div>
+                </td>
+                <td>
+                    <p><b>Meituan Daojia</b></p>
+                    <p>Go Developer</p>
+                    <p>Jan 2026 – Apr 2026</p>
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Projects -->
+    <section>
+        <h2>Projects</h2>
+        <div class="projects">
+            Projects will be added soon.
+        </div>
+    </section>
+
+</div>
+</body>
+</html>
